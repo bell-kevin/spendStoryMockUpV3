@@ -6,6 +6,7 @@ import StepThree from './components/StepThree';
 import StepFour from './components/StepFour';
 import StepFive from './components/StepFive';
 import StepSix from './components/StepSix';
+import ThemeToggle from './components/ThemeToggle';
 
 const STORAGE_KEY = 'spend-story-data';
 
@@ -56,7 +57,8 @@ function App() {
   };
 
   return (
-    <div className="min-h-screen bg-neutral-50">
+    <div className="min-h-screen bg-neutral-50 dark:bg-neutral-900">
+      <ThemeToggle />
       {currentStep === 1 && (
         <StepOne
           nonNegotiables={nonNegotiables}

@@ -114,11 +114,11 @@ export default function StepFour({
 
   if (transactions.length === 0) {
     return (
-      <div className="min-h-screen bg-neutral-50 flex items-center justify-center px-6 py-12">
+      <div className="min-h-screen bg-neutral-50 dark:bg-neutral-900 flex items-center justify-center px-6 py-12">
         <div className="w-full max-w-2xl">
-          <div className="bg-white rounded-lg shadow-sm p-8 mb-8">
-            <h2 className="text-2xl font-light text-neutral-800 mb-2">Reveal Actual Spending</h2>
-            <p className="text-neutral-600 mb-8 font-light">
+          <div className="bg-white dark:bg-neutral-800 rounded-lg shadow-sm p-8 mb-8">
+            <h2 className="text-2xl font-light text-neutral-800 dark:text-neutral-100 mb-2">Reveal Actual Spending</h2>
+            <p className="text-neutral-600 dark:text-neutral-400 mb-8 font-light">
               Upload your transaction data or use sample data to see where money is actually going.
             </p>
 
@@ -194,7 +194,7 @@ export default function StepFour({
             >
               Back
             </button>
-            <div className="text-center text-sm text-neutral-500">Step 4 of 6</div>
+            <div className="text-center text-sm text-neutral-500 dark:text-neutral-400">Step 4 of 6</div>
           </div>
         </div>
       </div>
@@ -202,26 +202,26 @@ export default function StepFour({
   }
 
   return (
-    <div className="min-h-screen bg-neutral-50 px-6 py-12">
+    <div className="min-h-screen bg-neutral-50 dark:bg-neutral-900 px-6 py-12">
       <div className="w-full max-w-5xl mx-auto">
-        <div className="bg-white rounded-lg shadow-sm p-8 mb-8">
-          <h2 className="text-2xl font-light text-neutral-800 mb-6">Your Actual Spending</h2>
+        <div className="bg-white dark:bg-neutral-800 rounded-lg shadow-sm p-8 mb-8">
+          <h2 className="text-2xl font-light text-neutral-800 dark:text-neutral-100 mb-6">Your Actual Spending</h2>
 
           <div className="grid grid-cols-3 gap-6 mb-8">
             <div className="bg-neutral-50 rounded-lg p-6 border border-neutral-200">
-              <p className="text-sm text-neutral-600 mb-2">Total Spend</p>
+              <p className="text-sm text-neutral-600 dark:text-neutral-400 mb-2">Total Spend</p>
               <p className="text-3xl font-light text-neutral-800">
                 ${totalSpend.toLocaleString()}
               </p>
             </div>
             <div className="bg-neutral-50 rounded-lg p-6 border border-neutral-200">
-              <p className="text-sm text-neutral-600 mb-2">Non-Negotiables</p>
+              <p className="text-sm text-neutral-600 dark:text-neutral-400 mb-2">Non-Negotiables</p>
               <p className="text-3xl font-light text-neutral-800">
                 ${nonNegotiableSpend.toLocaleString()}
               </p>
             </div>
             <div className="bg-neutral-50 rounded-lg p-6 border border-neutral-200">
-              <p className="text-sm text-neutral-600 mb-2">Discretionary Spend</p>
+              <p className="text-sm text-neutral-600 dark:text-neutral-400 mb-2">Discretionary Spend</p>
               <p className="text-3xl font-light text-neutral-800">
                 ${discretionarySpend.toLocaleString()}
               </p>
@@ -330,7 +330,7 @@ export default function StepFour({
           >
             Back
           </button>
-          <div className="text-center text-sm text-neutral-500">Step 4 of 6</div>
+          <div className="text-center text-sm text-neutral-500 dark:text-neutral-400">Step 4 of 6</div>
           <button
             onClick={onNext}
             className="px-8 py-3 bg-neutral-800 text-white rounded hover:bg-neutral-700 transition-colors"

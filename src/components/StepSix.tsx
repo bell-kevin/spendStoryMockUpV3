@@ -86,17 +86,17 @@ export default function StepSix({ transactions, priorities, nonNegotiables, onRe
   }, [transactions, priorities]);
 
   return (
-    <div className="min-h-screen bg-neutral-50 px-6 py-12">
+    <div className="min-h-screen bg-neutral-50 dark:bg-neutral-900 px-6 py-12">
       <div className="w-full max-w-5xl mx-auto">
-        <div className="bg-white rounded-lg shadow-sm p-8 mb-8">
-          <h2 className="text-2xl font-light text-neutral-800 mb-2">Full Alignment Model</h2>
-          <p className="text-neutral-600 mb-8 font-light">
+        <div className="bg-white dark:bg-neutral-800 rounded-lg shadow-sm p-8 mb-8">
+          <h2 className="text-2xl font-light text-neutral-800 dark:text-neutral-100 mb-2">Full Alignment Model</h2>
+          <p className="text-neutral-600 dark:text-neutral-400 mb-8 font-light">
             What would spending look like if it perfectly matched your priorities?
           </p>
 
           <div className="grid grid-cols-2 gap-8 mb-8">
             <div className="bg-neutral-50 rounded-lg p-6 border border-neutral-200">
-              <h3 className="text-lg font-medium text-neutral-800 mb-6">Your Spend Today</h3>
+              <h3 className="text-lg font-medium text-neutral-800 dark:text-neutral-100 mb-6">Your Spend Today</h3>
               <div className="space-y-4">
                 {priorities.map(p => {
                   const current = projectionData.currentSpend[p.name] || 0;
@@ -148,7 +148,7 @@ export default function StepSix({ transactions, priorities, nonNegotiables, onRe
             </div>
 
             <div className="bg-green-50 rounded-lg p-6 border border-green-200">
-              <h3 className="text-lg font-medium text-neutral-800 mb-6">Full Alignment</h3>
+              <h3 className="text-lg font-medium text-neutral-800 dark:text-neutral-100 mb-6">Full Alignment</h3>
               <div className="space-y-4">
                 {priorities.map(p => {
                   const ideal = projectionData.idealSpend[p.name];
@@ -198,7 +198,7 @@ export default function StepSix({ transactions, priorities, nonNegotiables, onRe
 
           {projectionData.changes.length > 0 && (
             <div className="bg-neutral-50 rounded-lg p-6 border border-neutral-200 mb-8">
-              <h3 className="text-lg font-medium text-neutral-800 mb-4">
+              <h3 className="text-lg font-medium text-neutral-800 dark:text-neutral-100 mb-4">
                 What Would Need to Change?
               </h3>
               <div className="space-y-3">

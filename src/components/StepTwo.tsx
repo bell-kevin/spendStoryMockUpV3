@@ -81,11 +81,11 @@ export default function StepTwo({ priorities, onUpdate, onNext, onBack }: StepTw
   };
 
   return (
-    <div className="min-h-screen bg-neutral-50 flex items-center justify-center px-6 py-12">
+    <div className="min-h-screen bg-neutral-50 dark:bg-neutral-900 flex items-center justify-center px-6 py-12">
       <div className="w-full max-w-2xl">
-        <div className="bg-white rounded-lg shadow-sm p-8 mb-8">
-          <h2 className="text-2xl font-light text-neutral-800 mb-2">Define Your Priorities</h2>
-          <p className="text-neutral-600 mb-6 font-light">
+        <div className="bg-white dark:bg-neutral-800 rounded-lg shadow-sm p-8 mb-8">
+          <h2 className="text-2xl font-light text-neutral-800 dark:text-neutral-100 mb-2">Define Your Priorities</h2>
+          <p className="text-neutral-600 dark:text-neutral-400 mb-6 font-light">
             {isNaming
               ? "Name the values or goals you want to fund after covering essentials."
               : "Assign percentage weights to show how discretionary funds should ideally be distributed."}
@@ -226,7 +226,7 @@ export default function StepTwo({ priorities, onUpdate, onNext, onBack }: StepTw
           )}
         </div>
 
-        <div className="text-center text-sm text-neutral-500">
+        <div className="text-center text-sm text-neutral-500 dark:text-neutral-400">
           Step 2 of 6
         </div>
       </div>
